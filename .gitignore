@@ -1,0 +1,25 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+logs/
+
+# Dataset (if large, optional)
+dataset/
+
+# Models / trained AI files
+model/
+*.h5
+*.pkl
+
+# OS / editor files
+.DS_Store
+*.log
+
+# Optional: JSON outputs or temp files
+*.json
